@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventful - Yasal Metinler</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --accent-orange: #e67e22;
+            --bg-light: #f8f9fa;
+            --text-dark: #2c3e50;
+            --white: #ffffff;
+            --danger-red: #c0392b; /* Silme bölümü için yeni renk */
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #1e3d1a 100%);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-orange);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: -1px;
+        }
+
+        nav {
+            background: var(--white);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: var(--accent-orange);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-green);
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--accent-orange);
+            font-size: 1.2rem;
+            margin-top: 25px;
+        }
+
+        .delete-section {
+            border: 2px solid var(--danger-red);
+            background-color: #fff5f5;
+        }
+
+        .delete-section h2 {
+            color: var(--danger-red);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: var(--accent-orange);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: transform 0.2s;
+        }
+
+        .delete-btn {
+            background: var(--danger-red);
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav { flex-direction: column; align-items: center; gap: 10px; }
+            header h1 { font-size: 1.8rem; }
+            section { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>EVENTFUL</h1>
+    <p>Sosyal Etkinlik Platformu - Resmi Politikalar</p>
+</header>
+
+<nav>
+    <a href="#kullanim">Kullanım Koşulları</a>
+    <a href="#gizlilik">Gizlilik Politikası</a>
+    <a href="#kvkk">KVKK Aydınlatma Metni</a>
+    <a href="#hesapsilme" style="color: var(--danger-red);">Hesap Silme</a>
+</nav>
+
+<div class="container">
+
+    <section id="kullanim">
+        <h2>EVENTFUL KULLANIM KOŞULLARI</h2>
+        <p><strong>Yürürlük Tarihi:</strong> 21.04.2026</p>
+        
+        <h3>1. Taraflar ve Onay</h3>
+        <p>Eventful uygulamasını kullanarak, bu koşulları kabul etmiş sayılırsınız. Bu sözleşme, kullanıcı ile Eventful yönetimi arasındaki yasal anlaşmadır.</p>
+        
+        <h3>2. Yaş Sınırı</h3>
+        <p>Platformumuzun doğası gereği, kullanıcıların en az 18 yaşında olması zorunludur. Kayıt olan her kullanıcı 18 yaşından büyük olduğunu taahhüt eder.</p>
+        
+        <h3>3. Hizmet Kapsamı</h3>
+        <p>Eventful, sosyal etkinliklerin planlanması ve duyurulması için bir platform sağlar. Etkinliklerdeki fiziksel güvenliğinizden ve diğer kullanıcılarla olan bireysel ilişkilerinizden kendiniz sorumlusunuz.</p>
+        
+        <h3>4. Yasaklı Davranışlar</h3>
+        <p>Topluluk huzurunu bozan taciz, yasa dışı içerik paylaşımı, spam ve dolandırıcılık faaliyetleri hesabın kalıcı olarak kapatılmasına neden olur.</p>
+        
+        <h3>5. Sorumluluk Reddi</h3>
+        <p>Etkinliklerde meydana gelebilecek kaza, kayıp veya uyuşmazlıklardan Eventful sorumlu tutulamaz. Uygulama "olduğu gibi" sunulmaktadır.</p>
+        
+        <p><strong>İletişim:</strong> fatihkull17@gmail.com</p>
+    </section>
+
+    <section id="gizlilik">
+        <h2>EVENTFUL GİZLİLİK POLİTİKASI</h2>
+        <p><strong>Yürürlük Tarihi:</strong> 21.04.2026</p>
+        
+        <h3>1. Toplanan Veriler</h3>
+        <ul>
+            <li><strong>Hesap Bilgileri:</strong> Ad, soyad, e-posta adresi (Firebase Authentication ile güvenli şekilde saklanır).</li>
+            <li><strong>Konum Verileri:</strong> Size yakın etkinlikleri gösterebilmek için cihazınızın konum bilgisi işlenebilir.</li>
+            <li><strong>Medya:</strong> Profil fotoğrafı veya etkinlik görselleri yüklediğinizde bu veriler Google Cloud Storage üzerinde barındırılır.</li>
+        </ul>
+        
+        <h3>2. Veri İşleme Amacı</h3>
+        <p>Toplanan veriler sadece uygulamanın temel fonksiyonlarını yerine getirmek (etkinlik eşleştirme, bildirim gönderme) amacıyla kullanılır.</p>
+        
+        <h3>3. Üçüncü Taraf Hizmetleri</h3>
+        <p>Uygulamamız altyapı olarak Google Firebase kullanmaktadır. Verileriniz Google'ın yüksek güvenlikli sunucularında korunur ve reklam amaçlı üçüncü taraflara satılmaz.</p>
+    </section>
+
+    <section id="kvkk">
+        <h2>EVENTFUL KVKK AYDINLATMA METNİ</h2>
+        <p><strong>Veri Sorumlusu:</strong> Fatih Çelik (fatihkull17@gmail.com)</p>
+        
+        <h3>1. Kişisel Verilerin İşlenme Amacı</h3>
+        <p>Eventful uygulaması üzerinden toplanan kişisel verileriniz (Ad, soyad, e-posta, konum ve profil fotoğrafı); uygulama üzerinde kullanıcı hesabı oluşturulması, etkinliklerin konumunuza göre listelenmesi ve uygulama güvenliğinin sağlanması amaçlarıyla işlenmektedir.</p>
+    </section>
+
+    <section id="hesapsilme" class="delete-section">
+        <h2>HESAP VE VERİ SİLME TALEBİ</h2>
+        <p>Eventful olarak veri gizliliğinize önem veriyoruz. Hesabınızı ve hesabınızla ilişkili tüm verileri kalıcı olarak silmek istiyorsanız aşağıdaki yöntemleri kullanabilirsiniz:</p>
+        
+        <h3>Hangi Verileriniz Silinir?</h3>
+        <ul>
+            <li>Profil bilgileriniz (İsim, e-posta, biyografi)</li>
+            <li>Cloud Storage üzerindeki profil ve etkinlik fotoğraflarınız</li>
+            <li>Oluşturduğunuz tüm etkinlik kayıtları</li>
+            <li>Uygulama içi tercihleriniz ve geçmişiniz</li>
+        </ul>
+
+        <h3>Nasıl Silinir?</h3>
+        <p><strong>Uygulama İçi:</strong> Ayarlar > Hesap Ayarları > Hesabı Sil yolunu izleyerek tüm verilerinizi saniyeler içinde silebilirsiniz.</p>
+        <p><strong>Web Üzerinden Talep:</strong> Uygulamaya erişiminiz yoksa, kayıtlı e-posta adresiniz üzerinden aşağıdaki butona tıklayarak bize bir silme talebi gönderebilirsiniz. Talebiniz <strong>7 iş günü</strong> içinde işleme alınacak ve verileriniz kalıcı olarak yok edilecektir.</p>
+        
+        <a href="mailto:fatihkull17@gmail.com?subject=Eventful Hesap Silme Talebi&body=Merhaba, Eventful uygulamasına kayıtlı olduğum e-posta adresim üzerinden hesabımın ve tüm verilerimin kalıcı olarak silinmesini talep ediyorum." class="contact-btn delete-btn">Hesabımın Silinmesini Talep Ediyorum</a>
+    </section>
+
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 Eventful. Tüm hakları saklıdır.</p>
+    <a href="mailto:fatihkull17@gmail.com" class="contact-btn">Destek İçin Bize Yazın</a>
+</div>
+
+</body>
+</html>
